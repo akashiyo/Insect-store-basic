@@ -1,0 +1,13 @@
+id,nom,,prix,description,image
+01,toto,10eu,insecte sympa,./images/77
+02,titi,11eu,insecte sympa,./images/4
+03,tata,12eu,insecte piquant,./images/44
+04,tutu,13eu,insecte piquant,./images/22
+05,tete,14eu,insecte rampant,./images/88
+06,tintin,15eu,insecte rampant,./images/5
+07,tonton,16eu,insecte rampant,./images/6
+08,tyty,17eu,insecte piquant,./images/99
+09,toutou,18eu,insecte amusant,./images/100
+010,tatie,19eu,insecte amusant,./images/33
+011,tatu,20eu,insecte amusant,./images/66
+
